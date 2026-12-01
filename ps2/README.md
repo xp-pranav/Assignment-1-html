@@ -16,10 +16,14 @@ A two-column promotional landing and enquiry page for **ITM MBA College (Khargha
 ## File Structure
 ```text
 ps2/
-├── index.html   # Two-column landing page and enquiry form markup
-├── style.css    # Float-based two-column layout, form styling, and button hover effects
-└── README.md    # Problem statement documentation
+├── index.html              # Two-column landing page and enquiry form markup
+├── style.css               # Float-based two-column layout, form styling, and button hover effects
+├── itm-enquiry-output.png  # Rendered output screenshot
+└── README.md               # Problem statement documentation
 ```
 
 ## How to Run
 Open `index.html` directly in any web browser.
+
+## Output
+![ITM Enquiry Page Output](./itm-enquiry-output.png)

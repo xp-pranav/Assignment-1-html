@@ -1,7 +1,7 @@
 # Assignment 1 - HTML & CSS Fundamentals
 
 ## Overview
-This folder contains four HTML & CSS practice problems covering basic card layouts, enquiry forms, Flexbox landing pages, and CSS keyframe animations.
+This folder contains four HTML & CSS practice problems covering basic card layouts, enquiry forms, Flexbox landing pages, and CSS keyframe animations, along with their output screenshots/recordings.
 
 ## Problem Statements
 
@@ -18,18 +18,22 @@ Assignmnet 1/
 ├── Ps1/
 │   ├── index.html
 │   ├── style.css
+│   ├── panda-card-output.png
 │   └── README.md
 ├── ps2/
 │   ├── index.html
 │   ├── style.css
+│   ├── itm-enquiry-output.png
 │   └── README.md
 ├── ps3/
 │   ├── index.html
 │   ├── style.css
+│   ├── studylab-output.png
 │   └── README.md
 ├── ps4/
 │   ├── index.html
 │   ├── style.css
+│   ├── bouncing-sphere-output.mov
 │   └── README.md
 └── README.md
 ```

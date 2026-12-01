@@ -14,10 +14,14 @@ A pure CSS keyframe animation demonstrating two opposing bouncing spheres on a f
 ## File Structure
 ```text
 ps4/
-├── index.html   # Animation stage and two sphere elements
-├── style.css    # Keyframes, responsive breakpoints, and reduced-motion support
-└── README.md    # Problem statement documentation
+├── index.html                  # Animation stage and two sphere elements
+├── style.css                   # Keyframes, responsive breakpoints, and reduced-motion support
+├── bouncing-sphere-output.mov  # Screen recording of the animation output
+└── README.md                   # Problem statement documentation
 ```
 
 ## How to Run
 Open `index.html` directly in any web browser.
+
+## Output
+- Screen recording: [bouncing-sphere-output.mov](./bouncing-sphere-output.mov)

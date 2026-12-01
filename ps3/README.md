@@ -15,10 +15,14 @@ A responsive-style landing page for **StudyLab**, an online learning platform, f
 ## File Structure
 ```text
 ps3/
-├── index.html   # Navbar, hero section, and 4 feature cards
-├── style.css    # Flexbox layout for navbar, main split, and feature columns
-└── README.md    # Problem statement documentation
+├── index.html           # Navbar, hero section, and 4 feature cards
+├── style.css            # Flexbox layout for navbar, main split, and feature columns
+├── studylab-output.png  # Rendered output screenshot
+└── README.md            # Problem statement documentation
 ```
 
 ## How to Run
 Open `index.html` directly in any web browser.
+
+## Output
+![StudyLab Output](./studylab-output.png)

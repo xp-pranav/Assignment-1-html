@@ -11,10 +11,14 @@ A simple static profile/info card webpage displaying information about the Giant
 ## File Structure
 ```text
 Ps1/
-├── index.html   # Card markup (image, heading, description, rating)
-├── style.css    # Flexbox centering and card styling
-└── README.md    # Problem statement documentation
+├── index.html             # Card markup (image, heading, description, rating)
+├── style.css              # Flexbox centering and card styling
+├── panda-card-output.png  # Rendered output screenshot
+└── README.md              # Problem statement documentation
 ```
 
 ## How to Run
 Open `index.html` directly in any web browser.
+
+## Output
+![Panda Card Output](./panda-card-output.png)
