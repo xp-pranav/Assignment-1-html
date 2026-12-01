@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #F5D042;
+  overflow: hidden;
+}
+
+.animation-stage {
+  width: 100%;
+  max-width: 900px;
+  height: 650px;
+  position: relative;
+}
+
+.sphere {
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sphere-one {
+  left: 15%;
+  top: 20px;
+  background-color: #02343f;
+  animation: firstBounce 2.5s ease-in-out infinite alternate;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+}
+
+.sphere-two {
+  right: 15%;
+  top: 20px;
+  background-color: #331b3f;
+  animation: secondBounce 2.5s ease-in-out infinite alternate;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes firstBounce {
+  0% {
+    transform: translateY(0);
+  }
+
+  100% {
+    transform: translateY(420px);
+  }
+}
+
+@keyframes secondBounce {
+  0% {
+    transform: translateY(420px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .sphere {
+    width: 100px;
+    height: 100px;
+  }
+
+  .sphere-one {
+    left: 10%;
+  }
+
+  .sphere-two {
+    right: 10%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sphere {
+    animation: none;
+  }
+}

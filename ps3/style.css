@@ -1,0 +1,146 @@
+* {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            box-shadow: 0 2px 5px lightgray;
+        }
+
+        .logo {
+            background: linear-gradient(to right, purple, blue);
+            color: white;
+            padding: 12px 20px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .menu {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+
+        .main {
+            display: flex;
+            justify-content: space-between;
+            align-items: stretch;
+            gap: 40px;
+            padding: 40px 5%;
+        }
+
+
+        .left {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            flex: 1;
+            order: 1;
+        }
+
+        .left h5 {
+            color: royalblue;
+        }
+
+        .left h1 {
+            font-size: 32px;
+        }
+
+        .left p {
+            color: gray;
+            line-height: 1.7;
+        }
+
+
+        .video {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .video img {
+            width: 130px;
+            height: 90px;
+            object-fit: cover;
+        }
+
+        .features {
+            display: flex;
+            flex: 1;
+            gap: 20px;
+            align-items: stretch;
+            order: 2;
+        }
+
+        .feature-column {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            gap: 20px;
+        }
+
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            min-width: 0;
+            padding: 25px 20px;
+            box-shadow: 0 2px 20px #eeeeee;
+            border-radius: 8px;
+        }
+
+
+        .circle {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            color: white;
+            font-size: 25px;
+           
+        }
+
+        .blue {
+            background-color: royalblue;
+        }
+
+        .pink {
+            background-color: deeppink;
+        }
+
+        .orange {
+            background-color: darkorange;
+        }
+
+        .green {
+            background-color: turquoise;
+        }
+
+        .card h3 {
+            font-size: 18px;
+        }
+
+        .card p {
+            color: gray;
+            
+        }
